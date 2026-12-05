@@ -34,4 +34,4 @@
 node scripts/studio.cjs
 ```
 
-[返回项目首页](../README.md) · **#大冰的小屋**
+[返回项目首页](../README.md) · **#大冰小屋**

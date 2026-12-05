@@ -3,17 +3,18 @@ name: "live-recording-desk"
 display_name: "直播录制台"
 display_name_en: "Live Recording Desk"
 description: "当用户想录制抖音或快手直播、查看直播指标或保存弹幕时间线时，在本机打开像素风录制台。"
-description_zh: "当用户想录制抖音或快手直播、查看直播指标或保存弹幕时间线时，在本机打开像素风录制台。 #大冰的小屋"
+description_zh: "当用户想录制抖音或快手直播、查看直播指标或保存弹幕时间线时，在本机打开像素风录制台。 #大冰小屋"
 description_en: "Open a local recording desk for Douyin or Kuaishou streams, chat and available audience metrics."
 examples_zh: ["打开直播录制台，我要录自己的直播。"]
 examples_en: ["Open the recording desk for my livestream."]
 version: "1.0.0"
+tags: ["大冰小屋"]
 author: "mzwmw2v484-commits"
 ---
 
 # 直播录制台
 
-标签：#大冰的小屋
+标签：#大冰小屋
 
 在运行 WorkBuddy 的 Mac 上启动。需要 Node.js 18 或以上，以及安装在“应用程序”里的 Google Chrome。用户只要了解功能时，可直接说明录制、直播数据和弹幕三个区域。
 
