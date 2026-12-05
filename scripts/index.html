@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>直播录制台</title>
+  <link rel="stylesheet" href="/ui.css">
+  <script defer src="/ui.js"></script>
+</head>
+<body>
+  <header class="top shell">
+    <div class="brand" lang="en"><i aria-hidden="true"></i>LIVE STUDIO</div>
+    <button id="folder" class="quiet" type="button"><i class="folder-icon" aria-hidden="true"></i>录制文件夹</button>
+  </header>
+  <main class="shell">
+    <section class="mast" aria-labelledby="studio-title">
+      <div class="roof-scene" aria-hidden="true"></div>
+      <div class="mast-copy">
+        <span class="status" role="status"><i aria-hidden="true"></i><b id="badge">待机</b></span>
+        <h1 id="studio-title">直播录制台</h1>
+        <nav aria-label="工作台导航">
+          <button type="button" data-scroll="monitor" aria-controls="monitor">录制监视器</button><button type="button" data-scroll="data" aria-controls="data">直播数据</button><button type="button" data-scroll="timeline" aria-controls="timeline">弹幕时间线</button>
+        </nav>
+      </div>
+    </section>
+
+    <section class="connect panel" aria-labelledby="url-label">
+      <form id="linkform">
+        <label id="url-label" for="url">直播间链接</label>
+        <input id="url" type="text" autocomplete="off" placeholder="粘贴抖音或快手直播间的分享链接" aria-describedby="hint">
+        <button id="open" class="light" type="submit">打开直播间 ↗</button>
+      </form>
+      <div id="hint" role="status">打开直播间，确认画面和声音正常后，返回这里开始录制。</div>
+    </section>
+
+    <div class="work">
+      <section id="monitor" tabindex="-1" class="monitor panel" aria-labelledby="monitor-heading">
+        <div class="sectionhead"><h2 id="monitor-heading">录制监视器</h2><span id="platform">未连接</span></div>
+        <div class="screen">
+          <video id="preview" muted autoplay playsinline></video>
+          <div id="idle">
+            <i class="viewfinder" aria-hidden="true"></i>
+            <strong id="screenTitle">等待直播信号</strong><small id="screenSub">抖音 / 快手</small>
+          </div>
+        </div>
+        <div class="transport">
+          <div class="counter"><span>录像时间码</span><strong id="timer">00:00:00</strong></div>
+          <button id="record" class="primary" type="button" disabled><i aria-hidden="true"></i><b>开始录制</b></button>
+        </div>
+      </section>
+
+      <section id="data" tabindex="-1" class="data panel" aria-labelledby="data-heading">
+        <div class="sectionhead"><h2 id="data-heading">直播数据</h2><span>每 5 秒存档</span></div>
+        <dl class="receiver">
+          <div class="metric"><dt><i aria-hidden="true"></i>在线人数</dt><dd id="online">—</dd></div>
+          <div class="metric"><dt><i aria-hidden="true"></i>点赞</dt><dd id="likes">—</dd></div>
+          <div class="metric"><dt><i aria-hidden="true"></i>累计观看</dt><dd id="views">—</dd></div>
+        </dl>
+        <small class="legend">— 表示暂未取得数据</small>
+      </section>
+    </div>
+
+    <section id="timeline" tabindex="-1" class="timeline panel" aria-labelledby="timeline-heading">
+      <div class="sectionhead"><h2 id="timeline-heading">弹幕时间线</h2><span id="total">0 条</span></div>
+      <div id="messages"><p>开始录制后，收到的弹幕会按录像时间码排列。</p></div>
+    </section>
+    <footer class="bottom"><span id="disk">保存到　影片 / 直播录制</span><button id="last" class="quiet" type="button" hidden>打开本场文件 ↗</button></footer>
+  </main>
+</body>
+</html>
